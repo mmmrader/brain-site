@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain: наш магазин</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>Brain</h1><p id="subtitle"></p></header>
+<main>
+  <section><h2>Ми в соцмережах</h2><ul id="links"></ul></section>
+  <section><h2>Телефони</h2><ul id="phones"></ul></section>
+  <section><h2>Де ми знаходимось</h2><ul id="location"></ul></section>
+</main>
+<dialog id="dlg" aria-labelledby="qr-title">
+  <div class="box">
+    <h2 id="qr-title"></h2>
+    <canvas id="canvas" role="img" aria-label="QR-код"></canvas>
+    <p id="qr-text"></p>
+    <button type="button" id="download">Завантажити PNG</button>
+    <button type="button" id="close" class="ghost">Закрити</button>
+  </div>
+</dialog>
+<p id="status" role="status"></p>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
