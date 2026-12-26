@@ -4,7 +4,7 @@ const STORE = {
   links: [
     { title: "Instagram", label: "@brain_alex128", url: "https://www.instagram.com/brain_alex128" },
     { title: "Telegram", label: "Brain Олександрія", url: "https://t.me/brainol128" },
-    { title: "Сайт", label: "brain.com.ua", url: "https://mmmrader.github.io/brain-site/" }
+    { title: "Сайт", label: "brain.com.ua", url: "https://brain.com.ua/ukr/" }
   ],
   phones: [
     { title: "Viber та Telegram", number: "+380685599742" },
